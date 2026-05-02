@@ -1,4 +1,13 @@
-<div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Flower Canvas</title>
+</head>
+<body>
+    <div class="container">
     <canvas id="canvas"></canvas>
     <div class="name">
         <span>
@@ -162,7 +171,6 @@
         gl_FragColor = vec4(color, 1.0);
     }
 </script>
-
 <script type="x-shader/x-vertex" id="vertexShader">
     varying vec2 vUv;
     void main() {
@@ -170,3 +178,6 @@
         gl_Position = vec4(position, 1.);
     }
 </script>
+<script src="./script.js" type="module"></script>
+</body>
+</html>
